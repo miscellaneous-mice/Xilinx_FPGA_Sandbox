@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Sandbox/Xilinx_FPGA/01_AND_Gate/project_1/project_1.srcs/sources_1/new/AND_OP.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'AND_OP'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Sandbox/Xilinx_FPGA/01_AND_Gate/project_1/project_1.srcs/sim_1/new/tb_TopSheet.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_TopSheet'
