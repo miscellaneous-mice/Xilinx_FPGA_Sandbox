@@ -52,6 +52,14 @@ begin
             rdata => rdata_v
         );
 
+    ILAWrapper : entity work.ILA_wrapper
+        port map (
+            clk     => clk,
+            PORT_0  => sw,
+            PORT_1  => btn,
+            PORT_2  => led_reg
+        );
+
     process(clk)
     begin
         if rising_edge(clk) then

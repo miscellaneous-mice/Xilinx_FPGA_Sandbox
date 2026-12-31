@@ -1,0 +1,9 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sim_1/new/BtnDebounceTb.vhd,1798758372,vhdl,,,,btndebouncetb,,,,,,,,
+C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sim_1/new/DualPortRamTb.vhd,1798757588,vhdl,,,,dualportramtb,,,,,,,,
+C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/BtnDebounce.vhd,1798223474,vhdl,C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sim_1/new/BtnDebounceTb.vhd,,,btndebounce,,,,,,,,
+C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/DualPortRam.vhd,1798217124,vhdl,C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sim_1/new/DualPortRamTb.vhd,,,dualportram,,,,,,,,

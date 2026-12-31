@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+Note: ALL TESTS PASSED!
+Time: 76 ns  Iteration: 0  Process: /DualPortRamTb/stim_process  File: C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sim_1/new/DualPortRamTb.vhd

@@ -110,12 +110,14 @@ set rc [catch {
   set_param checkpoint.writeSynthRtdsInDcp 1
   set_param general.usePosixSpawnForFork 1
   set_param chipscope.maxJobs 3
+  set_param synth.incrementalSynthesisCache C:/Users/prate/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-19172-POWERHOUSE/incrSyn
   set_param runs.launchOptions { -jobs 7  }
   open_checkpoint TopSheet_routed.dcp
   set_property webtalk.parent_dir C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.cache/wt [current_project]
 set_property TOP TopSheet [current_fileset]
 OPTRACE "read constraints: write_bitstream" START { }
 OPTRACE "read constraints: write_bitstream" END { }
+  set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
   catch { write_mem_info -force -no_partial_mmi TopSheet.mmi }
 OPTRACE "write_bitstream setup" END { }
 OPTRACE "write_bitstream" START { }

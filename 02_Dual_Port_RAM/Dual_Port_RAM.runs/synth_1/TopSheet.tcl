@@ -58,7 +58,7 @@ if {$::dispatch::connected} {
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param checkpoint.writeSynthRtdsInDcp 1
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 3
+set_param synth.incrementalSynthesisCache C:/Users/prate/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-19172-POWERHOUSE/incrSyn
 set_msg_config -id {Synth 8-256} -limit 10000
 set_msg_config -id {Synth 8-638} -limit 10000
 OPTRACE "Creating in-memory project" START { }
@@ -67,8 +67,10 @@ create_project -in_memory -part xc7z020clg400-1
 set_param project.singleFileAddWarning.threshold 0
 set_param project.compositeFile.enableAutoGeneration 0
 set_param synth.vivado.isSynthRun true
+set_msg_config -source 4 -id {IP_Flow 19-2162} -severity warning -new_severity info
 set_property webtalk.parent_dir C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.cache/wt [current_project]
 set_property parent.project_path C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.xpr [current_project]
+set_property XPM_LIBRARIES {XPM_CDC XPM_MEMORY} [current_project]
 set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property board_part_repo_paths {C:/Users/prate/AppData/Roaming/Xilinx/Vivado/2026.1/xhub/board_store/xilinx_board_store} [current_project]
@@ -80,8 +82,15 @@ OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
   C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/BtnDebounce.vhd
   C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/DualPortRam.vhd
+  C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/ILA_wrapper.vhd
   C:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/new/TopSheet.vhd
 }
+read_ip -quiet c:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.srcs/sources_1/ip/ila_0/ila_0.xci
+set_property used_in_synthesis false [get_files -all c:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc]
+set_property used_in_implementation false [get_files -all c:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila_impl.xdc]
+set_property used_in_implementation false [get_files -all c:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.gen/sources_1/ip/ila_0/ila_v6_2/constraints/ila.xdc]
+set_property used_in_implementation false [get_files -all c:/Sandbox/Xilinx_FPGA/02_Dual_Port_RAM/Dual_Port_RAM.gen/sources_1/ip/ila_0/ila_0_ooc.xdc]
+
 OPTRACE "Adding files" END { }
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
